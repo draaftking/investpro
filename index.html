@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#06245d">
+<title>InvestPro | Cartas de Crédito</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f4fa;
+  color: #10234c;
+}
+
+header {
+  background: #06245d;
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: #ffd400;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffd400;
+  color: #06245d;
+  padding: 14px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 390px;
+  background:
+    linear-gradient(90deg, rgba(2,24,69,.88), rgba(2,24,69,.08)),
+    url("banner.png") center 45% / cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 45px 6%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 570px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #ffd400;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+section {
+  padding: 45px 5%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #06245d;
+}
+
+.companies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+}
+
+.company {
+  background: white;
+  border: 1px solid #dce3ef;
+  padding: 22px 12px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #001b4d12;
+}
+
+.company:first-child {
+  border: 2px solid #e9bd00;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #001b4d15;
+}
+
+table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  background: #06245d;
+  color: white;
+  padding: 16px 10px;
+}
+
+td {
+  padding: 14px 8px;
+  border: 1px solid #e1e5ed;
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background: #fff4c2;
+}
+
+tbody tr:nth-child(odd) {
+  background: #fffbea;
+}
+
+.notice {
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  color: #52617b;
+}
+
+.simulator {
+  max-width: 650px;
+  margin: auto;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px #001b4d15;
+}
+
+.simulator label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: bold;
+}
+
+.simulator select,
+.simulator input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd4e4;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.result {
+  background: #edf3ff;
+  border-left: 5px solid #ffd400;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  line-height: 2;
+  display: none;
+}
+
+footer {
+  background: #06245d;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+footer strong {
+  color: #ffd400;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    min-height: 350px;
+    background-position: center;
+  }
+
+  .hero-content {
+    background: #001b4d66;
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  section {
+    padding: 35px 4%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🏠 <span>InvestPro</span></div>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#empresas">Empresas</a>
+    <a href="#simulacao">Simulação</a>
+    <a href="#vantagens">Vantagens</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <a class="btn" href="#simulacao">🚀 Simule Agora</a>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>Contemplação de <span>Cartas de Crédito</span></h1>
+    <p>Seu sonho mais perto de você!</p>
+    <a href="#simulacao" class="btn">Faça sua simulação →</a>
+  </div>
+</section>
+
+<section id="empresas">
+  <h2 class="section-title">Nossas Empresas e Administradoras</h2>
+  <div class="companies" id="companies"></div>
+</section>
+
+<section id="simulacao">
+  <h2 class="section-title">Tabela de Cartas de Crédito</h2>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Carta de Crédito</th>
+          <th>Parcela Estimada</th>
+          <th>Lance 20%</th>
+          <th>Lance 30%</th>
+          <th>Lance 40%</th>
+        </tr>
+      </thead>
+      <tbody id="simulations"></tbody>
+    </table>
+  </div>
+
+  <p class="notice" id="notice"></p>
+</section>
+
+<section id="vantagens">
+  <h2 class="section-title">Vantagens do Consórcio</h2>
+
+  <div class="companies">
+    <div class="company">🛡️ Planejamento financeiro</div>
+    <div class="company">👍 Diferentes opções de crédito</div>
+    <div class="company">🏠 Realização de sonhos</div>
+    <div class="company">📊 Simulações ilustrativas</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Simule sua Carta de Crédito</h2>
+
+  <div class="simulator">
+    <label for="company">Empresa ou administradora</label>
+    <select id="company"></select>
+
+    <label for="credit">Valor da carta de crédito</label>
+    <select id="credit"></select>
+
+    <button class="btn" style="width:100%;margin-top:20px"
+      onclick="simulate()">CALCULAR SIMULAÇÃO</button>
+
+    <div class="result" id="result"></div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2 class="section-title">InvestPro</h2>
+  <p style="text-align:center">
+    Consulte as condições da administradora antes de contratar.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <strong>InvestPro</strong>
+  <p>Contemplação de Cartas de Crédito</p>
+  <p>© 2026 - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+let dados = null;
+
+const dinheiro = valor =>
+  Number(valor).toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+    maximumFractionDigits: 0
+  });
+
+async function carregarSite() {
+  try {
+    const resposta = await fetch("dados.json");
+    if (!resposta.ok) throw new Error("Erro ao carregar dados.json");
+
+    dados = await resposta.json();
+
+    document.getElementById("companies").innerHTML =
+      dados.empresas.map(nome =>
+        `<div class="company">${nome}</div>`
+      ).join("");
+
+    document.getElementById("company").innerHTML =
+      dados.empresas.map(nome =>
+        `<option value="${nome}">${nome}</option>`
+      ).join("");
+
+    document.getElementById("credit").innerHTML =
+      dados.simulacoes.map(item =>
+        `<option value="${item.credito}">${dinheiro(item.credito)}</option>`
+      ).join("");
+
+    document.getElementById("simulations").innerHTML =
+      dados.simulacoes.map(item => `
+        <tr>
+          <td>${dinheiro(item.credito)}</td>
+          <td>${dinheiro(item.parcela)}</td>
+          <td>${dinheiro(item.lance20)}</td>
+          <td>${dinheiro(item.lance30)}</td>
+          <td>${dinheiro(item.lance40)}</td>
+        </tr>
+      `).join("");
+
+    document.getElementById("notice").textContent = dados.aviso;
+
+  } catch (erro) {
+    document.getElementById("companies").textContent =
+      "Não foi possível carregar os dados. Verifique o arquivo dados.json.";
+    console.error(erro);
+  }
+}
+
+function simulate() {
+  const credito = Number(document.getElementById("credit").value);
+  const item = dados.simulacoes.find(x => x.credito === credito);
+  const empresa = document.getElementById("company").value;
+
+  if (!item) return;
+
+  const resultado = document.getElementById("result");
+
+  resultado.innerHTML = `
+    <strong>Resultado ilustrativo</strong><br>
+    Empresa: ${empresa}<br>
+    Crédito: ${dinheiro(item.credito)}<br>
+    Parcela estimada: ${dinheiro(item.parcela)}<br>
+    Lance de 20%: ${dinheiro(item.lance20)}<br>
+    Lance de 30%: ${dinheiro(item.lance30)}<br>
+    Lance de 40%: ${dinheiro(item.lance40)}
+  `;
+
+  resultado.style.display = "block";
+}
+
+carregarSite();
+</script>
+
+</body>
+</html>
