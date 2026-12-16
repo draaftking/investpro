@@ -1,0 +1,83 @@
+{
+  "site": {
+    "nome": "InvestPro",
+    "titulo": "Contemplação de Cartas de Crédito",
+    "subtitulo": "Seu sonho mais perto de você!",
+    "imagem": "banner.png"
+  },
+  "empresas": [
+    "InvestPro",
+    "Contempla Capital",
+    "LGI Capital",
+    "BK Prime",
+    "Contemplei",
+    "Grupo C3",
+    "Ademicon",
+    "Embracon",
+    "Rodobens",
+    "Porto Seguro Consórcio",
+    "Caixa Consórcios",
+    "Bradesco Consórcios",
+    "Itaú Consórcios",
+    "Santander Consórcios"
+  ],
+  "simulacoes": [
+    {
+      "credito": 30000,
+      "parcela": 207,
+      "lance20": 6000,
+      "lance30": 9000,
+      "lance40": 12000
+    },
+    {
+      "credito": 50000,
+      "parcela": 344,
+      "lance20": 10000,
+      "lance30": 15000,
+      "lance40": 20000
+    },
+    {
+      "credito": 100000,
+      "parcela": 689,
+      "lance20": 20000,
+      "lance30": 30000,
+      "lance40": 40000
+    },
+    {
+      "credito": 150000,
+      "parcela": 1033,
+      "lance20": 30000,
+      "lance30": 45000,
+      "lance40": 60000
+    },
+    {
+      "credito": 200000,
+      "parcela": 1378,
+      "lance20": 40000,
+      "lance30": 60000,
+      "lance40": 80000
+    },
+    {
+      "credito": 300000,
+      "parcela": 2067,
+      "lance20": 60000,
+      "lance30": 90000,
+      "lance40": 120000
+    },
+    {
+      "credito": 500000,
+      "parcela": 3444,
+      "lance20": 100000,
+      "lance30": 150000,
+      "lance40": 200000
+    },
+    {
+      "credito": 1000000,
+      "parcela": 6889,
+      "lance20": 200000,
+      "lance30": 300000,
+      "lance40": 400000
+    }
+  ],
+  "aviso": "Simulação ilustrativa: parcelas calculadas dividindo o valor do crédito. Valores sujeitos às condições e aprovação da administradora."
+}
